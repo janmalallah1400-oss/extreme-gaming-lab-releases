@@ -1,11 +1,12 @@
 {
-    "version":  "1.2.1",
+    "version":  "1.2.2",
     "date":  "2026-12-02",
     "changes":  [
+                    "الألعاب المثبّتة خارج المنصات (مثل Forza Horizon 6 في مجلد على القرص) تظهر الآن في اقتراحات المكتبة",
                     "أول تحديث عبر زر «حدّث الآن»: ينزّل الملفات المتغيّرة فقط، مشفّرة",
                     "زر «الأفضل لجهازك» في خطوات الإعداد، وأيقونات جديدة"
                 ],
-    "package":  "https://github.com/janmalallah1400-oss/extreme-gaming-lab-releases/releases/download/v1.2.1/ExtremeGamingLab-1.2.1.eglu",
-    "sha256":  "C1E691F17C18348013F418871BFDEDD1E2D04305573B055E012C35E7C52B950F",
+    "package":  "https://github.com/janmalallah1400-oss/extreme-gaming-lab-releases/releases/download/v1.2.2/ExtremeGamingLab-1.2.2.eglu",
+    "sha256":  "C5F135EE2E3DA8BC3929D84051426D140A805FDB3F00B197877E6D31A777D726",
     "base":  "1.2.0"
 }
