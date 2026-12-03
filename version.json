@@ -1,7 +1,10 @@
 {
-    "version":  "1.4.0",
+    "version":  "1.4.1",
     "date":  "2026-12-03",
     "changes":  [
-
-                ]
+                    "أول تحديث بعد النسخة الأساسية 1.4.0"
+                ],
+    "package":  "https://github.com/janmalallah1400-oss/extreme-gaming-lab-releases/releases/download/v1.4.1/ExtremeGamingLab-1.4.1.eglu",
+    "sha256":  "9C0D44E7F905A53F1F2BFCB3DA7F428CDFCC620043314AB257281408B660982A",
+    "base":  "1.4.0"
 }
