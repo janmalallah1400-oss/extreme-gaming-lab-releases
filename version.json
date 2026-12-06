@@ -1,10 +1,16 @@
 {
-    "version":  "1.4.1",
-    "date":  "2026-12-03",
+    "version":  "1.4.2",
+    "date":  "2026-12-06",
     "changes":  [
+                    "الجلسة التلقائية تعمل فقط للعبة لها اختيارات محفوظة، ولا تبدأ للعبة كانت مفتوحة قبل فتح الأداة",
+                    "إعدادات المظهر التي أعدتها بنفسك لا تُعدّ مشكلة ولا تُطبَّق من جديد",
+                    "التنظيف عند بدء ويندوز لم يعد يُظهر نافذة",
+                    "زر «الأفضل لجهازك» لم يعد يؤخّر برامج بدء التشغيل",
+                    "تقرير «ما بقي بعد التنظيف» يذكر فقط ما طُلب تنظيفه",
+                    "كل مفتاح في صفحة الخدمات يقول ما يعنيه: يُطبَّق، يبقى كما هو، أو مطبّق أصلاً",
                     "أول تحديث بعد النسخة الأساسية 1.4.0"
                 ],
-    "package":  "https://github.com/janmalallah1400-oss/extreme-gaming-lab-releases/releases/download/v1.4.1/ExtremeGamingLab-1.4.1.eglu",
-    "sha256":  "9C0D44E7F905A53F1F2BFCB3DA7F428CDFCC620043314AB257281408B660982A",
+    "package":  "https://github.com/janmalallah1400-oss/extreme-gaming-lab-releases/releases/download/v1.4.2/ExtremeGamingLab-1.4.2.eglu",
+    "sha256":  "2A9BB34BE8D493FB8A505CC0D9AD51D51CBD19EAC6CFB45B057F08CD8B763B2B",
     "base":  "1.4.0"
 }
