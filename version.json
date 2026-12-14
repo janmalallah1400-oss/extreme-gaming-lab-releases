@@ -1,7 +1,8 @@
 {
-    "version":  "1.4.35",
+    "version":  "1.4.36",
     "date":  "2026-12-14",
     "changes":  [
+                    "Session safety on laptops: Wi-Fi never cut, anti-cheat kept,New Arabic type, tiles, guided end offers, Malwarebytes step, RTSS overlay, Edge removal",
                     "New layout and theme, step-by-step setup, grouped options,Faster cleanup with a total line; remove-apps names failures; sessions keep Claude",
                     "تحديث التعريفات يعمل الآن: كانت مهمة الأداة المرتفعة ترفض كل صف تعريف قبل أن تبدأ، فيظهر «لم يُحدَّث»",
                     "اسم التعريف يُكتب «الاسم (تعريف)» فلا تنقلب النقطتان بين العربية والإنجليزية",
@@ -12,10 +13,9 @@
                     "البرنامج المفتوح في الخلفية يُسأل عنه مرة واحدة ثم يُغلق ويُحدَّث",
                     "لوحة المفاتيح: Ctrl+1..9 للصفحات، Ctrl+Tab للتالية، Ctrl+F للبحث، F5 للتحديث، Alt+يسار أو زر الرجوع في الفأرة للخروج، F1 لقائمة الاختصارات",
                     "النقر بالزر الأيمن: حدّثه الآن، أبقِه، إلغاء التثبيت على صفوف التحديثات، وتثبيت أو إلغاء تثبيت على بطاقات التطبيقات، وفتح المجلد على البرامج المثبّتة",
-                    "تحديث البرامج دون فشل متوقَّع: إذا غيّر صانع البرنامج ملفه ولم يلحق به الكتالوج، يُثبَّت الملف الذي وقّعه صانعه نفسه، ولا يُقبل توقيع أي جهة أخرى",
-                    "البرنامج الذي لا يُثبَّت إصداره الجديد فوق القديم: يُنزَّل الجديد أولاً، ثم يُزال القديم ويُثبَّت الجديد، وإن تعذّر ذلك يعود القديم"
+                    "تحديث البرامج دون فشل متوقَّع: إذا غيّر صانع البرنامج ملفه ولم يلحق به الكتالوج، يُثبَّت الملف الذي وقّعه صانعه نفسه، ولا يُقبل توقيع أي جهة أخرى"
                 ],
-    "package":  "https://github.com/janmalallah1400-oss/extreme-gaming-lab-releases/releases/download/v1.4.35/ExtremeGamingLab-1.4.35.eglu",
-    "sha256":  "28C1B939FBB6A693CAD860592D83ABEE8AEE1DA644848E0447AEC280F2F71056",
+    "package":  "https://github.com/janmalallah1400-oss/extreme-gaming-lab-releases/releases/download/v1.4.36/ExtremeGamingLab-1.4.36.eglu",
+    "sha256":  "939275F380D3B8A5378F3D7032A49FA89A3B218958756ED0B31A9B8070890DB4",
     "base":  "1.4.0"
 }
